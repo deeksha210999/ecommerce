@@ -7,7 +7,7 @@ A complete production-ready e-commerce web application with role-based authentic
 - **Backend**: FastAPI (async) with SQLAlchemy
 - **Frontend**: React.js with React Router
 - **Database**: SQLite (development) or MySQL (production)
-- **Authentication**: JWT-based with role-based access control
+- **Authentication**: JWT-based with role-based access control.
 
 ## 📁 Project Structure
 
